@@ -1,0 +1,15 @@
+[project]
+name = "Codelab-Modul-6"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Rizqullah Zuhayr Alfito Khan", email = "fitokhan1@gmail.com"},
+]
+dependencies = ["streamlit==1.37.0", "pandas>=2.3.3", "scikit-learn>=1.10.0", "scipy>=1.18.1", "joblib>=1.6.0"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = "MIT"
+
+
+[tool.pdm]
+distribution = false
